@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Accent Bar -->
+    <header class="bg-light-primary text-light-on-primary border-b-2 border-gold">
+      <div class="max-w-[1240px] mx-auto px-page-margin h-[72px] flex items-center justify-between">
+        <a href="#beranda" class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary leading-tight">Fakultas Kedokteran</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Portal Administrasi</span>
+          </div>
+        </a>
+        <a href="#beranda" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-secondary-container hover:underline">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Kembali ke Portal Publik</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Centered Login Card -->
+    <main class="flex-1 flex items-center justify-center px-page-margin py-section">
+      <div class="w-full max-w-[440px] bg-light-surface border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs text-center">
+          <div class="w-12 h-12 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center mx-auto">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">admin_panel_settings</span>
+          </div>
+          <h1
+            data-component-id="typography-display"
+            data-component-type="typography"
+            data-component-variant="display"
+            data-design-text-token="headline-md"
+            class="font-headline text-headline-md text-light-on-surface mt-gutter-xs"
+          >Masuk Portal Admin</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Silakan masuk menggunakan akun admin atau editor fakultas.
+          </p>
+        </div>
+
+        <form action="#dashboard" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="login-email" class="font-label text-label-md text-light-on-surface">Email</label>
+            <input
+              id="login-email"
+              type="email"
+              required
+              placeholder="admin@fk-nusantara.ac.id"
+              class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2.5 focus:border-light-primary focus:ring-light-primary"
+            />
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="login-password" class="font-label text-label-md text-light-on-surface">Kata Sandi</label>
+            <input
+              id="login-password"
+              type="password"
+              required
+              placeholder="••••••••"
+              class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2.5 focus:border-light-primary focus:ring-light-primary"
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="w-full inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary py-3 px-gutter-md rounded font-label text-label-lg hover:opacity-95 transition-opacity mt-gutter-xs"
+          >
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            <span>Masuk</span>
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="py-gutter-md text-center font-body text-body-sm text-light-on-surface-variant border-t border-light-outline-variant bg-light-surface">
+      © 2026 Fakultas Kedokteran Universitas Nusantara.
+    </footer>
+
+  </div>
+</body>
+</html>

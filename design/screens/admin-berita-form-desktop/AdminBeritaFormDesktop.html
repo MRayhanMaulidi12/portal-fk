@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Berita Admin — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Sidebar Menu -->
+    <aside class="w-full lg:w-64 bg-light-primary text-light-on-primary border-b-2 lg:border-b-0 lg:border-r-2 border-gold flex flex-col shrink-0">
+      <div class="px-gutter-lg h-[72px] flex items-center gap-gutter-sm border-b border-light-on-primary/15">
+        <div class="w-9 h-9 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-title text-title-md text-light-on-primary leading-tight">Portal Admin</span>
+          <span class="font-label text-label-sm text-light-primary-container">Fakultas Kedokteran</span>
+        </div>
+      </div>
+
+      <nav aria-label="Menu admin" class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+        <a href="#admin-berita" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md bg-light-secondary-container text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">newspaper</span>
+          <span>Berita</span>
+        </a>
+        <a href="#admin-pengumuman" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+          <span>Pengumuman</span>
+        </a>
+        <a href="#admin-program-studi" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+          <span>Program Studi</span>
+        </a>
+        <a href="#admin-fasilitas" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">apartment</span>
+          <span>Fasilitas</span>
+        </a>
+        <a href="#admin-webinar" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+          <span>Webinar</span>
+        </a>
+        <a href="#admin-profil" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance</span>
+          <span>Profil Fakultas</span>
+        </a>
+        <a href="#admin-pengguna" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+          <span>Pengguna</span>
+        </a>
+        <div class="mt-auto pt-gutter-md border-t border-light-on-primary/15">
+          <a href="#login" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-secondary-container hover:bg-light-on-primary/10">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span>Keluar</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-light-surface border-b border-light-outline-variant px-gutter-lg h-[72px] flex items-center justify-between gap-gutter-md">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Form Tambah / Ubah Berita</h1>
+        <a href="#admin-berita" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Kembali ke Daftar</span>
+        </a>
+      </header>
+
+      <main class="flex-1 p-gutter-lg">
+        <form class="max-w-[820px] bg-light-surface border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="berita-judul" class="font-label text-label-md text-light-on-surface">Judul Berita</label>
+            <input id="berita-judul" type="text" required value="Simposium Nasional Kedokteran Tropis 2026 Resmi Dibuka" class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary" />
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="berita-tanggal" class="font-label text-label-md text-light-on-surface">Tanggal Terbit</label>
+            <input id="berita-tanggal" type="date" value="2026-12-22" class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 tabular-nums focus:border-light-primary focus:ring-light-primary max-w-xs" />
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="berita-isi" class="font-label text-label-md text-light-on-surface">Isi Berita</label>
+            <textarea id="berita-isi" rows="6" class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary">Fakultas Kedokteran Universitas Nusantara resmi membuka Simposium Nasional Kedokteran Tropis 2026 yang mempertemukan 180 peneliti biomedis, dokter spesialis penyakit dalam, dan praktisi kesehatan masyarakat.</textarea>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="berita-gambar" class="font-label text-label-md text-light-on-surface">Gambar Sampul</label>
+            <input id="berita-gambar" type="file" accept="image/*" class="font-body text-body-sm text-light-on-surface-variant" />
+          </div>
+
+          <div class="pt-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-md">
+            <button type="submit" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded font-label text-label-md hover:opacity-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+              <span>Simpan Berita</span>
+            </button>
+            <a href="#admin-berita" class="inline-flex items-center px-gutter-lg py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">Batal</a>
+          </div>
+        </form>
+      </main>
+    </div>
+
+  </div>
+</body>
+</html>

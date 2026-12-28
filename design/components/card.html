@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body p-gutter-xl max-w-5xl mx-auto">
+
+  <header class="mb-gutter-xl">
+    <h1 class="font-headline text-headline-lg text-light-on-surface mb-gutter-sm">Card</h1>
+    <p class="font-body text-body-md text-light-on-surface-variant">
+      Wadah modular untuk menampilkan ringkasan berita, pengumuman, fasilitas, program studi, dan jadwal webinar.
+    </p>
+  </header>
+
+  <section class="mb-gutter-xl">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-gutter-xs">elevated / outlined</h2>
+    <p class="font-body text-body-sm text-light-on-surface-variant mb-gutter-lg">
+      Kartu standar untuk berita terbaru, artikel, atau profil fasilitas dengan gambar berasio tetap.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="outlined"
+        class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full"
+      >
+        <div class="w-full h-48 bg-light-surface-container-low overflow-hidden">
+          <div class="w-full h-full bg-light-surface-container flex items-center justify-center text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">image</span>
+          </div>
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+          <header class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">22 Desember 2026</p>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">
+              Simposium Nasional Kedokteran Tropis 2026
+            </h3>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Fakultas menyelenggarakan forum ilmiah tahunan bersama peneliti klinis dan rumah sakit pendidikan.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-gutter-xl">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-gutter-xs">action</h2>
+    <p class="font-body text-body-sm text-light-on-surface-variant mb-gutter-lg">
+      Kartu dengan tombol aksi khusus di bagian bawah, ideal untuk kartu webinar terdekat atau program studi.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full"
+      >
+        <div class="flex flex-col gap-gutter-sm">
+          <header class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Kamis, 14 Januari 2027 • 09.00 WIB</p>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface text-balance">
+              Pendekatan Klinis Terkini Penanganan Hipertensi
+            </h3>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Pembicara: dr. Hendra Wijaya, Sp.PD-KGH • Kuota tersisa 42 peserta.
+          </p>
+        </div>
+        <footer class="pt-gutter-sm">
+          <a
+            href="#daftar"
+            class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-md py-2.5 rounded font-label text-label-md hover:opacity-95 transition-colors duration-state-change ease-state-change"
+          >
+            <span data-design-text-token="label-md">Daftar Webinar</span>
+          </a>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-gutter-xl">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-gutter-xs">interactive</h2>
+    <p class="font-body text-body-sm text-light-on-surface-variant mb-gutter-lg">
+      Kartu tautan penuh untuk daftar pengumuman atau navigasi cepat ke halaman detail.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#pengumuman-detail"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"
+      >
+        <header class="flex flex-col gap-gutter-xs">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Pengumuman Akademik • 20 Desember 2026</p>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+            Jadwal Pengisian KRS Semester Genap 2026/2027
+          </h3>
+        </header>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          Mahasiswa tahap sarjana dan profesi wajib menyelesaikan perwalian sebelum 10 Januari 2027.
+        </p>
+      </a>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Berita Mobile — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Navbar -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b-2 border-gold">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="#beranda" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold rounded">
+          <div class="w-9 h-9 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary leading-tight">Fakultas Kedokteran</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Universitas Nusantara</span>
+          </div>
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          data-component-id="button-icon"
+          data-component-type="button"
+          data-component-variant="icon"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded bg-light-on-primary/10 text-light-on-primary hover:bg-light-on-primary/20 transition-colors duration-state-change ease-state-change"
+        >
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Menu navigasi mobile" hidden class="bg-light-primary border-t border-light-on-primary/15 px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#beranda" class="font-label text-label-lg text-light-on-primary py-1.5">Beranda</a>
+        <a href="#visi-misi" class="font-label text-label-lg text-light-on-primary py-1.5">Visi &amp; Misi</a>
+        <a href="#program-studi" class="font-label text-label-lg text-light-on-primary py-1.5">Program Studi</a>
+        <a href="#fasilitas" class="font-label text-label-lg text-light-on-primary py-1.5">Fasilitas</a>
+        <a href="#berita" class="font-label text-label-lg text-light-secondary-container py-1.5">Berita</a>
+        <a href="#pengumuman" class="font-label text-label-lg text-light-on-primary py-1.5">Pengumuman</a>
+        <a href="#webinar" class="font-label text-label-lg text-light-on-primary py-1.5">Kalender Webinar</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <article class="bg-light-surface px-gutter-md py-gutter-xl flex flex-col gap-gutter-md">
+        <a href="#berita" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Daftar Berita</span>
+        </a>
+
+        <header class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">22 Des 2026</span>
+          </div>
+          <h1
+            data-component-id="typography-display"
+            data-component-type="typography"
+            data-component-variant="display"
+            data-design-text-token="display-lg-mobile"
+            class="font-display text-display-lg-mobile text-light-on-surface text-balance"
+          >Simposium Nasional Kedokteran Tropis 2026 Resmi Dibuka</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Oleh Tim Humas Fakultas Kedokteran</p>
+        </header>
+
+        <div class="rounded-md overflow-hidden border border-light-outline-variant">
+          <img src="../../images/berita_simposium.jpg" alt="Simposium Nasional Kedokteran Tropis 2026" class="w-full h-44 object-cover" />
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+            Fakultas Kedokteran Universitas Nusantara resmi membuka Simposium Nasional Kedokteran Tropis 2026 yang mempertemukan 180 peneliti biomedis dan dokter spesialis dari berbagai perguruan tinggi.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Dekan Fakultas Kedokteran, Nama Dekan, menyampaikan bahwa kolaborasi riset lintas institusi mempercepat pengembangan diagnostik cepat untuk penyakit menular tropis.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Selama dua hari penyelenggaraan, peserta mengikuti sesi presentasi oral, lokakarya surveilans epidemiologi puskesmas, serta pembahasan hilirisasi reagen diagnostik.
+          </p>
+        </div>
+
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm mt-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Berita Terkait</h2>
+          <a href="#berita-2" class="font-label text-label-md text-light-primary">• Pembaruan Modul Simulasi Klinis Berbasis Kasus Terpadu</a>
+          <a href="#berita-3" class="font-label text-label-md text-light-primary">• Layanan Pemeriksaan Kesehatan Gratis di Tiga Kecamatan</a>
+        </div>
+      </article>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t-4 border-gold px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-secondary-container" aria-hidden="true">school</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Fakultas Kedokteran</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">
+          Universitas Nusantara • Jl. Kesehatan Raya No. 12, Yogyakarta
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary">
+        <span class="font-label text-label-md text-light-secondary-container">Kontak Akademik</span>
+        <span>humas@fk-nusantara.ac.id • (0274) 551-2090</span>
+      </div>
+
+      <p class="font-body text-body-sm text-light-primary-container pt-gutter-md border-t border-light-on-primary/20">
+        © 2026 Fakultas Kedokteran Universitas Nusantara.
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

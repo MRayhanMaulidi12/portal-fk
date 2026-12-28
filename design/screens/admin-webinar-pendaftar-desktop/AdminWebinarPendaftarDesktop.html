@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Pendaftar Webinar Admin — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Sidebar Menu -->
+    <aside class="w-full lg:w-64 bg-light-primary text-light-on-primary border-b-2 lg:border-b-0 lg:border-r-2 border-gold flex flex-col shrink-0">
+      <div class="px-gutter-lg h-[72px] flex items-center gap-gutter-sm border-b border-light-on-primary/15">
+        <div class="w-9 h-9 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="font-title text-title-md text-light-on-primary leading-tight">Portal Admin</span>
+          <span class="font-label text-label-sm text-light-primary-container">Fakultas Kedokteran</span>
+        </div>
+      </div>
+
+      <nav aria-label="Menu admin" class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+        <a href="#admin-berita" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">newspaper</span>
+          <span>Berita</span>
+        </a>
+        <a href="#admin-pengumuman" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+          <span>Pengumuman</span>
+        </a>
+        <a href="#admin-program-studi" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+          <span>Program Studi</span>
+        </a>
+        <a href="#admin-fasilitas" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">apartment</span>
+          <span>Fasilitas</span>
+        </a>
+        <a href="#admin-webinar" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md bg-light-secondary-container text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+          <span>Webinar</span>
+        </a>
+        <a href="#admin-profil" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance</span>
+          <span>Profil Fakultas</span>
+        </a>
+        <a href="#admin-pengguna" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-on-primary hover:bg-light-on-primary/10">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+          <span>Pengguna</span>
+        </a>
+        <div class="mt-auto pt-gutter-md border-t border-light-on-primary/15">
+          <a href="#login" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded font-label text-label-md text-light-secondary-container hover:bg-light-on-primary/10">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span>Keluar</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Daftar Pendaftar Webinar</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Tatalaksana Hipertensi Resisten di Layanan Primer • 16 Januari 2027</p>
+        </div>
+        <a href="#admin-webinar" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Kembali ke Daftar Webinar</span>
+        </a>
+      </header>
+
+      <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant font-label text-label-md text-light-on-surface">
+                  <th class="px-gutter-md py-3">Nama</th>
+                  <th class="px-gutter-md py-3">Email</th>
+                  <th class="px-gutter-md py-3">Nomor HP</th>
+                  <th class="px-gutter-md py-3">Asal Institusi</th>
+                  <th class="px-gutter-md py-3 text-right">Aksi</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant font-body text-body-md">
+                <tr>
+                  <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">dr. Budi Santoso</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant">budi.santoso@rsud-sleman.id</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant tabular-nums">0812-3456-7890</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface">RSUD Sleman</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <button type="button" class="px-2.5 py-1.5 rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">dr. Siti Aminah, M.Kes</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant">siti.aminah@puskesmas-mlati.id</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant tabular-nums">0813-9876-5432</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface">Puskesmas Mlati II</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <button type="button" class="px-2.5 py-1.5 rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">Rizky Pratama, S.Ked</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant">rizky.pratama@mhs.fk-nusantara.ac.id</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant tabular-nums">0857-2233-4455</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface">FK Universitas Nusantara</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <button type="button" class="px-2.5 py-1.5 rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">dr. Dian Permatasari</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant">dian.permatasari@klinik-harapan.id</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant tabular-nums">0821-5566-7788</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface">Klinik Pratama Harapan</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <button type="button" class="px-2.5 py-1.5 rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">dr. Eko Nugroho, Sp.PD</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant">eko.nugroho@rs-nusantara.ac.id</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface-variant tabular-nums">0811-7788-9900</td>
+                  <td class="px-gutter-md py-3.5 text-light-on-surface">RS Pendidikan Nusantara</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <button type="button" class="px-2.5 py-1.5 rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="px-gutter-md py-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md bg-light-surface-container-low">
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Menampilkan 1–5 dari 72 pendaftar</p>
+            <nav aria-label="Paginasi pendaftar" class="flex flex-wrap items-center gap-gutter-xs">
+              <button type="button" disabled class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-md text-light-on-surface-variant opacity-60 cursor-not-allowed">Sebelumnya</button>
+              <a href="#p1" aria-current="page" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">1</a>
+              <a href="#p2" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md tabular-nums">2</a>
+              <a href="#p2" class="px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-primary font-label text-label-md">Berikutnya</a>
+            </nav>
+          </div>
+        </div>
+      </main>
+    </div>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin Mobile — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Admin Header -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b-2 border-gold">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-primary leading-tight">Portal Admin</span>
+            <span class="font-label text-label-sm text-light-primary-container">Fakultas Kedokteran</span>
+          </div>
+        </div>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Buka menu admin"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded bg-light-on-primary/10 text-light-on-primary"
+        >
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Menu admin mobile" hidden class="bg-light-primary border-t border-light-on-primary/15 px-gutter-md py-gutter-md flex flex-col gap-gutter-xs">
+        <a href="#admin-berita" class="font-label text-label-lg text-light-on-primary py-1.5">Berita</a>
+        <a href="#admin-pengumuman" class="font-label text-label-lg text-light-on-primary py-1.5">Pengumuman</a>
+        <a href="#admin-program-studi" class="font-label text-label-lg text-light-on-primary py-1.5">Program Studi</a>
+        <a href="#admin-fasilitas" class="font-label text-label-lg text-light-on-primary py-1.5">Fasilitas</a>
+        <a href="#admin-webinar" class="font-label text-label-lg text-light-on-primary py-1.5">Webinar</a>
+        <a href="#admin-profil" class="font-label text-label-lg text-light-on-primary py-1.5">Profil Fakultas</a>
+        <a href="#admin-pengguna" class="font-label text-label-lg text-light-on-primary py-1.5">Pengguna</a>
+        <a href="#login" class="font-label text-label-lg text-light-secondary-container py-1.5 border-t border-light-on-primary/15 mt-gutter-xs pt-gutter-sm">Keluar</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 p-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h1 class="font-headline text-headline-md text-light-on-surface">Dashboard Admin</h1>
+        <span class="inline-flex items-center bg-gold-soft text-on-gold-soft px-2.5 py-0.5 rounded-full font-label text-label-sm">Admin</span>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="#admin-berita" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-secondary">Berita</span>
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums">18</span>
+        </a>
+        <a href="#admin-pengumuman" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-secondary">Pengumuman</span>
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums">15</span>
+        </a>
+        <a href="#admin-program-studi" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-secondary">Program Studi</span>
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums">6</span>
+        </a>
+        <a href="#admin-fasilitas" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-secondary">Fasilitas</span>
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums">12</span>
+        </a>
+        <a href="#admin-webinar" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-secondary">Webinar</span>
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums">12</span>
+        </a>
+        <a href="#admin-pengguna" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-secondary">Pengguna</span>
+          <span class="font-headline text-headline-md text-light-on-surface tabular-nums">8</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

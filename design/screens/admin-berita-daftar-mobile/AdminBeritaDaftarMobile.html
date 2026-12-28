@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Berita Admin Mobile — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Admin Header -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b-2 border-gold">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-primary leading-tight">Portal Admin</span>
+            <span class="font-label text-label-sm text-light-primary-container">Berita</span>
+          </div>
+        </div>
+        <button id="mobile-menu-btn" type="button" aria-label="Buka menu admin" aria-expanded="false" aria-controls="mobile-nav-drawer" class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded bg-light-on-primary/10 text-light-on-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-nav-drawer" aria-label="Menu admin mobile" hidden class="bg-light-primary border-t border-light-on-primary/15 px-gutter-md py-gutter-md flex flex-col gap-gutter-xs">
+        <a href="#admin-berita" class="font-label text-label-lg text-light-secondary-container py-1.5">Berita</a>
+        <a href="#admin-pengumuman" class="font-label text-label-lg text-light-on-primary py-1.5">Pengumuman</a>
+        <a href="#admin-program-studi" class="font-label text-label-lg text-light-on-primary py-1.5">Program Studi</a>
+        <a href="#admin-fasilitas" class="font-label text-label-lg text-light-on-primary py-1.5">Fasilitas</a>
+        <a href="#admin-webinar" class="font-label text-label-lg text-light-on-primary py-1.5">Webinar</a>
+        <a href="#admin-profil" class="font-label text-label-lg text-light-on-primary py-1.5">Profil Fakultas</a>
+        <a href="#admin-pengguna" class="font-label text-label-lg text-light-on-primary py-1.5">Pengguna</a>
+        <a href="#login" class="font-label text-label-lg text-light-secondary-container py-1.5 border-t border-light-on-primary/15 mt-gutter-xs pt-gutter-sm">Keluar</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 p-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h1 class="font-headline text-headline-md text-light-on-surface">Daftar Berita</h1>
+        <a href="#tambah-berita" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-3 py-2 min-h-[44px] rounded font-label text-label-md shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span>Tambah</span>
+        </a>
+      </div>
+
+      <!-- Mobile Table Cards -->
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">22 Des 2026</span>
+          <h2 class="font-title text-title-md text-light-on-surface">Simposium Nasional Kedokteran Tropis 2026 Resmi Dibuka</h2>
+          <div class="flex items-center justify-end pt-gutter-xs border-t border-light-outline-variant gap-gutter-xs">
+            <a href="#ubah-1" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-sm">Ubah</a>
+            <button type="button" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+          </div>
+        </div>
+
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">18 Des 2026</span>
+          <h2 class="font-title text-title-md text-light-on-surface">Pembaruan Modul Simulasi Klinis Berbasis Kasus Terpadu</h2>
+          <div class="flex items-center justify-end pt-gutter-xs border-t border-light-outline-variant gap-gutter-xs">
+            <a href="#ubah-2" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-sm">Ubah</a>
+            <button type="button" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+          </div>
+        </div>
+
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14 Des 2026</span>
+          <h2 class="font-title text-title-md text-light-on-surface">Layanan Pemeriksaan Kesehatan Gratis di Tiga Kecamatan</h2>
+          <div class="flex items-center justify-end pt-gutter-xs border-t border-light-outline-variant gap-gutter-xs">
+            <a href="#ubah-3" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-sm">Ubah</a>
+            <button type="button" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Pagination -->
+      <div class="pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <button type="button" disabled class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded border border-light-outline-variant text-light-on-surface-variant opacity-60 cursor-not-allowed">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+        </button>
+        <span class="font-label text-label-md text-light-on-surface tabular-nums">Halaman 1 dari 4</span>
+        <a href="#p2" class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

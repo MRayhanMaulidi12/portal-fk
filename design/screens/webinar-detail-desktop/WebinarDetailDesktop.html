@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Webinar — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b-2 border-gold">
+      <div class="max-w-[1240px] mx-auto px-gutter-md lg:px-page-margin h-[72px] flex items-center justify-between gap-gutter-sm lg:gap-gutter-lg">
+        <a href="#beranda" class="flex items-center gap-gutter-sm min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold rounded">
+          <div class="w-10 h-10 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary leading-tight">Fakultas Kedokteran</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Universitas Nusantara</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#beranda" class="font-label text-label-md text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change ease-state-change py-1">Beranda</a>
+          <a href="#visi-misi" class="font-label text-label-md text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change ease-state-change py-1">Visi &amp; Misi</a>
+          <a href="#program-studi" class="font-label text-label-md text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change ease-state-change py-1">Program Studi</a>
+          <a href="#fasilitas" class="font-label text-label-md text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change ease-state-change py-1">Fasilitas</a>
+          <a href="#berita" class="font-label text-label-md text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change ease-state-change py-1">Berita</a>
+          <a href="#pengumuman" class="font-label text-label-md text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change ease-state-change py-1">Pengumuman</a>
+          <a href="#webinar" class="font-label text-label-md text-light-secondary-container border-b-2 border-gold py-1">Webinar</a>
+        </nav>
+
+        <a href="#admin-login" class="inline-flex items-center gap-gutter-xs bg-light-secondary-container text-light-on-secondary-container px-3 lg:px-gutter-md py-2 rounded font-label text-label-md hover:opacity-95 transition-opacity duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+          <span data-design-text-token="label-md">Masuk</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="bg-light-surface py-section">
+        <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+          <!-- Left Column: Poster, Info, Pembicara (7 cols) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant">
+              <a href="#beranda" class="hover:text-light-primary">Beranda</a>
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">chevron_right</span>
+              <a href="#webinar" class="hover:text-light-primary">Kalender Webinar</a>
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">chevron_right</span>
+              <span class="text-light-primary">Detail Webinar</span>
+            </nav>
+
+            <header class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="inline-flex items-center bg-gold-soft text-on-gold-soft px-3 py-1 rounded-full font-label text-label-sm">Webinar Klinis • 2 SKP</span>
+                <span class="inline-flex items-center bg-light-primary-container text-light-on-primary-container px-3 py-1 rounded-full font-label text-label-sm tabular-nums">Sisa 28 dari 100 Kursi</span>
+              </div>
+              <h1
+                data-component-id="typography-display"
+                data-component-type="typography"
+                data-component-variant="display"
+                data-design-text-token="display-lg"
+                class="font-display text-display-lg text-light-on-surface text-balance"
+              >Tatalaksana Hipertensi Resisten di Layanan Primer</h1>
+            </header>
+
+            <!-- Poster Webinar -->
+            <figure class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="../../images/berita_simposium.jpg" alt="Poster Webinar Tatalaksana Hipertensi Resisten di Layanan Primer" class="w-full h-[360px] object-cover" />
+              <figcaption class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant border-t border-light-outline-variant">
+                Poster resmi Webinar Ilmiah Departemen Kardiologi &amp; Kedokteran Keluarga Fakultas Kedokteran Universitas Nusantara.
+              </figcaption>
+            </figure>
+
+            <!-- Jadwal, Kuota, Batas Pendaftaran -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-secondary">Jadwal Pelaksanaan</span>
+                <span class="font-title text-title-md text-light-on-surface tabular-nums">Sabtu, 16 Jan 2027</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">09.00 – 12.00 WIB (Zoom)</span>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-secondary">Kuota Peserta</span>
+                <span class="font-title text-title-md text-light-on-surface tabular-nums">72 / 100 Terdaftar</span>
+                <span class="font-body text-body-sm text-light-primary tabular-nums">Tersisa 28 kursi</span>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-secondary">Batas Pendaftaran</span>
+                <span class="font-title text-title-md text-light-on-surface tabular-nums">14 Januari 2027</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Pukul 23.59 WIB</span>
+              </div>
+            </div>
+
+            <!-- Pembicara -->
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Pembicara</h2>
+              <div class="flex items-start gap-gutter-md">
+                <div class="w-11 h-11 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface">Prof. Dr. dr. Hendra Wijaya, Sp.JP(K)</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Guru Besar Kardiologi FK Universitas Nusantara</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm">
+              <a href="#webinar" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                <span data-design-text-token="label-lg">Kembali ke Kalender Webinar</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Registration Form & Status States (5 cols) -->
+          <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+
+            <!-- Formulir Pendaftaran -->
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Formulir Pendaftaran Webinar</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Tautan ruang Zoom dan e-sertifikat dikirimkan melalui email terdaftar.</p>
+              </div>
+
+              <form id="webinar-reg-form" class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="reg-nama" class="font-label text-label-md text-light-on-surface">Nama Lengkap</label>
+                  <input id="reg-nama" type="text" required placeholder="Contoh: dr. Budi Santoso" class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary" />
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="reg-email" class="font-label text-label-md text-light-on-surface">Alamat Email</label>
+                  <input id="reg-email" type="email" required placeholder="nama@institusi.ac.id" class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary" />
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="reg-hp" class="font-label text-label-md text-light-on-surface">Nomor HP / WhatsApp</label>
+                  <input id="reg-hp" type="tel" required placeholder="0812-3456-7890" class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 tabular-nums focus:border-light-primary focus:ring-light-primary" />
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="reg-institusi" class="font-label text-label-md text-light-on-surface">Asal Institusi</label>
+                  <input id="reg-institusi" type="text" required placeholder="Rumah Sakit / Fakultas / Puskesmas" class="rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2 focus:border-light-primary focus:ring-light-primary" />
+                </div>
+
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary py-3 px-gutter-md rounded font-label text-label-lg hover:opacity-95 transition-opacity">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">how_to_reg</span>
+                  <span>Daftar Sekarang</span>
+                </button>
+              </form>
+            </div>
+
+            <!-- Pesan Pendaftaran Berhasil -->
+            <div id="state-berhasil" class="bg-light-primary-container border border-light-primary rounded-md p-gutter-lg flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-light-primary shrink-0" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-primary-container">Pendaftaran Berhasil</h3>
+                <p class="font-body text-body-sm text-light-on-primary-container">
+                  Terima kasih, data Anda telah tercatat. Nomor registrasi dan tautan Zoom telah dikirim ke email Anda.
+                </p>
+              </div>
+            </div>
+
+            <!-- Keadaan Kuota Penuh -->
+            <div id="state-kuota-penuh" class="bg-light-error-container border border-light-error rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-error shrink-0" aria-hidden="true">event_busy</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-light-on-error-container">Kuota Penuh</h3>
+                  <p class="font-body text-body-sm text-light-on-error-container">
+                    Maaf, seluruh kuota peserta untuk sesi ini telah terpenuhi. Pendaftaran ditutup otomatis.
+                  </p>
+                </div>
+              </div>
+              <button type="button" disabled class="w-full py-2.5 px-gutter-md rounded bg-light-surface text-light-on-surface-variant border border-light-outline-variant font-label text-label-md opacity-70 cursor-not-allowed">
+                Pendaftaran Ditutup (Kuota Penuh)
+              </button>
+            </div>
+
+          </aside>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t-4 border-gold">
+      <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary-container" aria-hidden="true">school</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">Fakultas Kedokteran</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container max-w-prose">
+            Universitas Nusantara • Gedung Pendidikan Kedokteran Terpadu, Jl. Kesehatan Raya No. 12, Yogyakarta 55281.
+          </p>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary-container">Tautan Publik</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-primary">
+            <li><a href="#visi-misi" class="hover:underline">Visi dan Misi</a></li>
+            <li><a href="#program-studi" class="hover:underline">Program Studi</a></li>
+            <li><a href="#fasilitas" class="hover:underline">Fasilitas Kampus</a></li>
+            <li><a href="#kalender-webinar" class="hover:underline">Kalender Webinar</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary-container">Kontak Akademik</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-primary">
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-secondary-container" aria-hidden="true">mail</span>
+              <span>humas@fk-nusantara.ac.id</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-secondary-container" aria-hidden="true">call</span>
+              <span class="tabular-nums">(0274) 551-2090</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-secondary-container" aria-hidden="true">schedule</span>
+              <span>Senin – Jumat, 08.00 – 16.00 WIB</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-light-on-primary/20">
+        <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md font-body text-body-sm text-light-primary-container">
+          <span>© 2026 Fakultas Kedokteran Universitas Nusantara. Seluruh hak cipta dilindungi.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('webinar-reg-form');
+      var successBox = document.getElementById('state-berhasil');
+      if (form && successBox) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

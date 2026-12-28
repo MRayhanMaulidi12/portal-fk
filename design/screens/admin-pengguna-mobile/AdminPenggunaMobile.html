@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar &amp; Form Pengguna Mobile — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Admin Header -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b-2 border-gold">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-primary leading-tight">Portal Admin</span>
+            <span class="font-label text-label-sm text-light-primary-container">Pengguna</span>
+          </div>
+        </div>
+        <button id="mobile-menu-btn" type="button" aria-label="Buka menu admin" aria-expanded="false" aria-controls="mobile-nav-drawer" class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded bg-light-on-primary/10 text-light-on-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-nav-drawer" aria-label="Menu admin mobile" hidden class="bg-light-primary border-t border-light-on-primary/15 px-gutter-md py-gutter-md flex flex-col gap-gutter-xs">
+        <a href="#admin-berita" class="font-label text-label-lg text-light-on-primary py-1.5">Berita</a>
+        <a href="#admin-pengumuman" class="font-label text-label-lg text-light-on-primary py-1.5">Pengumuman</a>
+        <a href="#admin-program-studi" class="font-label text-label-lg text-light-on-primary py-1.5">Program Studi</a>
+        <a href="#admin-fasilitas" class="font-label text-label-lg text-light-on-primary py-1.5">Fasilitas</a>
+        <a href="#admin-webinar" class="font-label text-label-lg text-light-on-primary py-1.5">Webinar</a>
+        <a href="#admin-profil" class="font-label text-label-lg text-light-on-primary py-1.5">Profil Fakultas</a>
+        <a href="#admin-pengguna" class="font-label text-label-lg text-light-secondary-container py-1.5">Pengguna</a>
+        <a href="#login" class="font-label text-label-lg text-light-secondary-container py-1.5 border-t border-light-on-primary/15 mt-gutter-xs pt-gutter-sm">Keluar</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 p-gutter-md flex flex-col gap-gutter-lg">
+      <h1 class="font-headline text-headline-md text-light-on-surface">Daftar Pengguna</h1>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-light-on-surface">dr. Ratna Dewi</span>
+            <span class="inline-flex items-center bg-gold-soft text-on-gold-soft px-2.5 py-0.5 rounded-full font-label text-label-sm">Admin</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">ratna.dewi@fk-nusantara.ac.id</p>
+          <div class="flex items-center gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+            <button type="button" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-sm">Ubah</button>
+            <button type="button" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+          </div>
+        </div>
+
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-light-on-surface">Ahmad Fauzi, S.Kom</span>
+            <span class="inline-flex items-center bg-light-primary-container text-light-on-primary-container px-2.5 py-0.5 rounded-full font-label text-label-sm">Editor</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">ahmad.fauzi@fk-nusantara.ac.id</p>
+          <div class="flex items-center gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+            <button type="button" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded border border-light-outline-variant text-light-primary font-label text-label-sm">Ubah</button>
+            <button type="button" class="inline-flex items-center justify-center px-3 py-2 min-h-[44px] rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Pengguna -->
+      <section class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-light-on-surface pb-gutter-xs border-b border-light-outline-variant">Tambah / Ubah Pengguna</h2>
+        <form class="flex flex-col gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="m-user-nama" class="font-label text-label-md text-light-on-surface">Nama Lengkap</label>
+            <input id="m-user-nama" type="text" required placeholder="Nama pengguna" class="min-h-[44px] rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2" />
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="m-user-email" class="font-label text-label-md text-light-on-surface">Email</label>
+            <input id="m-user-email" type="email" required placeholder="nama@fk-nusantara.ac.id" class="min-h-[44px] rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2" />
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="m-user-password" class="font-label text-label-md text-light-on-surface">Kata Sandi</label>
+            <input id="m-user-password" type="password" placeholder="Minimal 8 karakter" class="min-h-[44px] rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2" />
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="m-user-role" class="font-label text-label-md text-light-on-surface">Role Pengguna</label>
+            <select id="m-user-role" class="min-h-[44px] rounded border border-light-outline bg-light-surface text-light-on-surface font-body text-body-md px-3 py-2">
+              <option value="admin">Admin</option>
+              <option value="editor" selected>Editor</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <button type="submit" class="flex-1 min-h-[44px] inline-flex items-center justify-center bg-light-primary text-light-on-primary py-2.5 px-gutter-md rounded font-label text-label-md">Simpan</button>
+            <button type="reset" class="flex-1 min-h-[44px] inline-flex items-center justify-center py-2.5 px-gutter-md rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md">Batal</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

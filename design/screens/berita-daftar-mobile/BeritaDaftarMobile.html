@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita Mobile — Portal Fakultas Kedokteran</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Navbar -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b-2 border-gold">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="#beranda" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold rounded">
+          <div class="w-9 h-9 rounded bg-gold-soft text-on-gold-soft flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary leading-tight">Fakultas Kedokteran</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Universitas Nusantara</span>
+          </div>
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          data-component-id="button-icon"
+          data-component-type="button"
+          data-component-variant="icon"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded bg-light-on-primary/10 text-light-on-primary hover:bg-light-on-primary/20 transition-colors duration-state-change ease-state-change"
+        >
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Menu navigasi mobile" hidden class="bg-light-primary border-t border-light-on-primary/15 px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#beranda" class="font-label text-label-lg text-light-on-primary py-1.5">Beranda</a>
+        <a href="#visi-misi" class="font-label text-label-lg text-light-on-primary py-1.5">Visi &amp; Misi</a>
+        <a href="#program-studi" class="font-label text-label-lg text-light-on-primary py-1.5">Program Studi</a>
+        <a href="#fasilitas" class="font-label text-label-lg text-light-on-primary py-1.5">Fasilitas</a>
+        <a href="#berita" class="font-label text-label-lg text-light-secondary-container py-1.5">Berita</a>
+        <a href="#pengumuman" class="font-label text-label-lg text-light-on-primary py-1.5">Pengumuman</a>
+        <a href="#webinar" class="font-label text-label-lg text-light-on-primary py-1.5">Kalender Webinar</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Header -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md py-gutter-xl flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Kabar Kampus</span>
+        <h1
+          data-component-id="typography-display"
+          data-component-type="typography"
+          data-component-variant="display"
+          data-design-text-token="display-lg-mobile"
+          class="font-display text-display-lg-mobile text-light-on-surface text-balance"
+        >Berita Fakultas Kedokteran</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Kegiatan akademik, capaian riset klinis, dan pengabdian masyarakat.
+        </p>
+      </section>
+
+      <!-- News List & Pagination -->
+      <section class="bg-light-surface px-gutter-md py-gutter-xl flex flex-col gap-gutter-md">
+        <article
+          data-component-id="card-elevated"
+          data-component-type="card"
+          data-component-variant="outlined"
+          class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col"
+        >
+          <img src="../../images/berita_simposium.jpg" alt="Simposium Nasional Kedokteran Tropis 2026" class="w-full h-40 object-cover" />
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">22 Des 2026</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+              Simposium Nasional Kedokteran Tropis 2026 Resmi Dibuka
+            </h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              180 peneliti dan dokter spesialis membahas deteksi dini penyakit tropis.
+            </p>
+          </div>
+        </article>
+
+        <article
+          data-component-id="card-elevated"
+          data-component-type="card"
+          data-component-variant="outlined"
+          class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col"
+        >
+          <img src="../../images/berita_kurikulum.jpg" alt="Pembaruan Modul Simulasi Klinis" class="w-full h-40 object-cover" />
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">18 Des 2026</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+              Pembaruan Modul Simulasi Klinis Berbasis Kasus Terpadu
+            </h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              Laboratorium keterampilan klinis kini dilengkapi manekin responsif terbaru.
+            </p>
+          </div>
+        </article>
+
+        <article
+          data-component-id="card-elevated"
+          data-component-type="card"
+          data-component-variant="outlined"
+          class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col"
+        >
+          <img src="../../images/berita_pengabdian.jpg" alt="Layanan Pemeriksaan Kesehatan Gratis" class="w-full h-40 object-cover" />
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">14 Des 2026</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+              Layanan Pemeriksaan Kesehatan Gratis di Tiga Kecamatan
+            </h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              Tim dosen dan dokter muda menjangkau 650 warga untuk skrining kesehatan.
+            </p>
+          </div>
+        </article>
+
+        <article
+          data-component-id="card-elevated"
+          data-component-type="card"
+          data-component-variant="outlined"
+          class="bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col"
+        >
+          <img src="../../images/fasilitas_lab_riset.jpg" alt="Tim Riset Biomolekuler" class="w-full h-40 object-cover" />
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">9 Des 2026</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+              Tim Riset Biomolekuler Raih Pendanaan Konsorsium
+            </h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              Penelitian biomarker resistensi antibiotik memasuki uji validasi klinis.
+            </p>
+          </div>
+        </article>
+
+        <!-- Mobile Pagination -->
+        <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+          <button type="button" disabled aria-label="Halaman sebelumnya" class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded border border-light-outline-variant text-light-on-surface-variant opacity-60 cursor-not-allowed">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          </button>
+          <span class="font-label text-label-md text-light-on-surface tabular-nums">Halaman 1 dari 5</span>
+          <a href="#page-2" aria-label="Halaman berikutnya" class="inline-flex items-center justify-center w-11 h-11 min-h-[44px] rounded border border-light-outline-variant bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t-4 border-gold px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-secondary-container" aria-hidden="true">school</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Fakultas Kedokteran</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">
+          Universitas Nusantara • Jl. Kesehatan Raya No. 12, Yogyakarta
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary">
+        <span class="font-label text-label-md text-light-secondary-container">Kontak Akademik</span>
+        <span>humas@fk-nusantara.ac.id • (0274) 551-2090</span>
+      </div>
+
+      <p class="font-body text-body-sm text-light-primary-container pt-gutter-md border-t border-light-on-primary/20">
+        © 2026 Fakultas Kedokteran Universitas Nusantara.
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
