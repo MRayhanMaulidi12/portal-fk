@@ -6,6 +6,147 @@
 @source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-gold: #D4A017;
+    --color-gold-soft: #FFF4D6;
+    --color-on-gold-soft: #4A3500;
+    --color-success: #1B6E47;
+    --color-on-success: #FFFFFF;
+    --color-warning: #B25E09;
+    --color-on-warning: #FFFFFF;
+
+    --color-light-primary: #0E4D3A;
+    --color-light-on-primary: #FFFFFF;
+    --color-light-primary-container: #D6EFE4;
+    --color-light-on-primary-container: #002116;
+    --color-light-secondary: #795900;
+    --color-light-on-secondary: #FFFFFF;
+    --color-light-secondary-container: #FEC73F;
+    --color-light-on-secondary-container: #3F2E00;
+    --color-light-error: #BA1A1A;
+    --color-light-on-error: #FFFFFF;
+    --color-light-error-container: #FFDAD6;
+    --color-light-on-error-container: #93000A;
+    --color-light-background: #FFFFFF;
+    --color-light-on-background: #191C1A;
+    --color-light-surface: #FFFFFF;
+    --color-light-surface-container-lowest: #FFFFFF;
+    --color-light-surface-container-low: #F4F7F5;
+    --color-light-surface-container: #ECF1EE;
+    --color-light-surface-container-high: #E3E9E5;
+    --color-light-surface-container-highest: #D8E0DB;
+    --color-light-on-surface: #191C1A;
+    --color-light-surface-variant: #DBE5DE;
+    --color-light-on-surface-variant: #404944;
+    --color-light-outline: #707974;
+    --color-light-outline-variant: #C4CEC8;
+    --color-light-inverse-surface: #2E312F;
+    --color-light-inverse-on-surface: #EFF1EE;
+
+    --radius-DEFAULT: 8px;
+    --radius-sm: 4px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-full: 9999px;
+
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section: 56px;
+    --spacing-page-margin: 24px;
+
+    --font-sans: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Source Sans 3', sans-serif;
+    --font-headline: 'Source Sans 3', sans-serif;
+    --font-title: 'Source Sans 3', sans-serif;
+    --font-body: 'Source Sans 3', sans-serif;
+    --font-label: 'Source Sans 3', sans-serif;
+
+    --text-display-lg: 44px;
+    --text-display-lg--line-height: 52px;
+    --text-display-lg--letter-spacing: -0.5px;
+    --text-display-lg--font-weight: 700;
+
+    --text-display-lg-mobile: 30px;
+    --text-display-lg-mobile--line-height: 36px;
+    --text-display-lg-mobile--letter-spacing: -0.25px;
+    --text-display-lg-mobile--font-weight: 700;
+
+    --text-headline-lg: 32px;
+    --text-headline-lg--line-height: 40px;
+    --text-headline-lg--letter-spacing: -0.25px;
+    --text-headline-lg--font-weight: 700;
+
+    --text-headline-md: 24px;
+    --text-headline-md--line-height: 32px;
+    --text-headline-md--letter-spacing: 0px;
+    --text-headline-md--font-weight: 700;
+
+    --text-title-lg: 20px;
+    --text-title-lg--line-height: 28px;
+    --text-title-lg--letter-spacing: 0px;
+    --text-title-lg--font-weight: 600;
+
+    --text-title-md: 18px;
+    --text-title-md--line-height: 26px;
+    --text-title-md--letter-spacing: 0px;
+    --text-title-md--font-weight: 600;
+
+    --text-body-lg: 17px;
+    --text-body-lg--line-height: 26px;
+    --text-body-lg--letter-spacing: 0px;
+    --text-body-lg--font-weight: 400;
+
+    --text-body-md: 15px;
+    --text-body-md--line-height: 24px;
+    --text-body-md--letter-spacing: 0px;
+    --text-body-md--font-weight: 400;
+
+    --text-body-sm: 13px;
+    --text-body-sm--line-height: 20px;
+    --text-body-sm--letter-spacing: 0.1px;
+    --text-body-sm--font-weight: 400;
+
+    --text-label-lg: 15px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.1px;
+    --text-label-lg--font-weight: 600;
+
+    --text-label-md: 13px;
+    --text-label-md--line-height: 18px;
+    --text-label-md--letter-spacing: 0.2px;
+    --text-label-md--font-weight: 600;
+
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 16px;
+    --text-label-sm--letter-spacing: 0.25px;
+    --text-label-sm--font-weight: 600;
+}
+
+@layer base {
+    .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+@layer utilities {
+    .rounded {
+        border-radius: 8px;
+    }
 }
