@@ -22,6 +22,13 @@ class AdminCrudTest extends TestCase
 
     private const PNG_BASE64 = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=';
 
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        config(['portal.upload_disk' => 'public']);
+    }
+
     private function fakePng(string $name = 'gambar.png'): FakeFile
     {
         return FakeFile::createWithContent($name, base64_decode(self::PNG_BASE64));
