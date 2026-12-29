@@ -60,7 +60,10 @@ return [
     |
     */
 
-    'files' => storage_path('framework/sessions'),
+    'files' => env(
+        'SESSION_FILES_PATH',
+        (bool) env('VERCEL', false) ? '/tmp/sessions' : storage_path('framework/sessions')
+    ),
 
     /*
     |--------------------------------------------------------------------------

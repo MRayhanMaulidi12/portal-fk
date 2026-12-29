@@ -2,6 +2,12 @@
 
 use Illuminate\Support\Str;
 
+$isVercel = (bool) env('VERCEL', false);
+$cachePath = env(
+    'CACHE_PATH',
+    $isVercel ? '/tmp/cache/data' : storage_path('framework/cache/data')
+);
+
 return [
 
     /*
@@ -15,7 +21,7 @@ return [
     |
     */
 
-    'default' => env('CACHE_STORE', 'database'),
+    'default' => env('CACHE_STORE', $isVercel ? 'file' : 'database'),
 
     /*
     |--------------------------------------------------------------------------
@@ -49,8 +55,8 @@ return [
 
         'file' => [
             'driver' => 'file',
-            'path' => storage_path('framework/cache/data'),
-            'lock_path' => storage_path('framework/cache/data'),
+            'path' => $cachePath,
+            'lock_path' => $cachePath,
         ],
 
         'memcached' => [
