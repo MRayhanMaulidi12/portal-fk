@@ -10,6 +10,7 @@ use App\Models\SiteSetting;
 use App\Models\StudyProgram;
 use App\Models\Webinar;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Carbon;
 use Tests\TestCase;
 
 class PublicPortalTest extends TestCase
@@ -111,5 +112,45 @@ class PublicPortalTest extends TestCase
             ->assertOk()
             ->assertSee('Webinar Februari')
             ->assertDontSee('Webinar Januari');
+    }
+
+    public function test_webinar_month_filter_does_not_overflow_on_day_29(): void
+    {
+        Carbon::setTestNow('2026-12-29');
+
+        try {
+            Webinar::factory()->create([
+                'title' => 'Webinar Januari 2027',
+                'starts_at' => '2027-01-15 09:00:00',
+                'registration_deadline' => '2027-01-10 09:00:00',
+            ]);
+
+            Webinar::factory()->create([
+                'title' => 'Webinar Februari 2027',
+                'starts_at' => '2027-02-28 09:00:00',
+                'registration_deadline' => '2027-02-20 09:00:00',
+            ]);
+
+            Webinar::factory()->create([
+                'title' => 'Webinar Maret 2027',
+                'starts_at' => '2027-03-01 09:00:00',
+                'registration_deadline' => '2027-02-20 09:00:00',
+            ]);
+
+            $this->get(route('webinars.index'))
+                ->assertOk()
+                ->assertSee('Januari 2027')
+                ->assertSee('Februari 2027')
+                ->assertSee('Maret 2027');
+
+            $this->get(route('webinars.index', ['bulan' => '2027-02']))
+                ->assertOk()
+                ->assertSee('Februari 2027')
+                ->assertSee('Webinar Februari 2027')
+                ->assertDontSee('Webinar Januari 2027')
+                ->assertDontSee('Webinar Maret 2027');
+        } finally {
+            Carbon::setTestNow();
+        }
     }
 }

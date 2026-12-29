@@ -23,7 +23,7 @@ class WebinarController extends Controller
             ->values()
             ->map(fn (string $value) => [
                 'value' => $value,
-                'label' => Carbon::createFromFormat('Y-m', $value)
+                'label' => Carbon::createFromFormat('!Y-m', $value)
                     ->locale('id')
                     ->translatedFormat('F Y'),
             ]);
@@ -33,7 +33,7 @@ class WebinarController extends Controller
             ->orderBy('starts_at');
 
         if ($selectedMonth !== '' && $monthOptions->contains('value', $selectedMonth)) {
-            $start = Carbon::createFromFormat('Y-m-d', $selectedMonth.'-01')
+            $start = Carbon::createFromFormat('!Y-m-d', $selectedMonth.'-01')
                 ->locale('id')
                 ->startOfDay();
             $end = (clone $start)->endOfMonth()->endOfDay();
